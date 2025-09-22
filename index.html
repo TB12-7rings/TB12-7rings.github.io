@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Elden Ring Hub</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background-color: #1c1c1c;
+      color: #ffffff;
+    }
+    header {
+      background-color: #2a2a2a;
+      color: #f0d88c;
+      text-align: center;
+      padding: 20px 10px;
+    }
+    nav {
+      background-color: #111;
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      padding: 15px 0;
+    }
+    nav a {
+      text-decoration: none;
+      color: #f0d88c;
+      font-weight: bold;
+      font-size: 1rem;
+      transition: color 0.2s ease;
+    }
+    nav a:hover {
+      color: #ffffff;
+    }
+
+    
+    .hero {
+      position: relative;
+      text-align: center;
+      background-image: url('https://i.imgur.com/nwQXNID.jpeg');
+      background-size: cover;
+      background-position: center;
+      padding: 120px 20px;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+    }
+    .hero h2, .hero p {
+      position: relative;
+      z-index: 1;
+    }
+    .hero h2 {
+  font-size: 4rem;   
+  margin-bottom: 1rem;
+  color: #f0d88c;
+  text-transform: uppercase
+  letter-spacing: 2px;  
+    }
+    .hero p {
+      font-size: 1.3rem;
+      color: #e0e0e0;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    
+    main {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      gap: 2rem;
+      padding: 3rem 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .card {
+      position: relative;
+      background: #2a2a2a;
+      border-radius: 1rem;
+      overflow: hidden;
+      transition: transform 0.3s;
+      min-height: 300px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+    .card:hover {
+      transform: scale(1.02);
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+      z-index: 0;
+    }
+    .card h2, .card p, .card a {
+      position: relative;
+      z-index: 1;
+    }
+    .card h2 {
+      color: #f0d88c;
+      margin: 1rem;
+      font-size: 1.8rem;
+    }
+    .card p {
+      margin: 0 1rem 1.5rem;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    .card a {
+      align-self: flex-start;
+      margin: 0 1rem 1.5rem;
+      padding: 0.6rem 1.2rem;
+      background: #f0d88c;
+      color: #1c1c1c;
+      text-decoration: none;
+      border-radius: 0.5rem;
+      font-weight: bold;
+      transition: background 0.2s ease;
+    }
+    .card a:hover {
+      background: #ffffff;
+    }
+
+    
+    .card.why { background-image: url('https://i.imgur.com/dQaNfb6.jpeg'); background-size: cover; background-position: center; }
+    .card.info { background-image: url('https://i.imgur.com/NoUMUFl.jpeg'); background-size: cover; background-position: center; }
+    .card.bosses { background-image: url('https://i.imgur.com/kONOSpj.jpeg'); background-size: cover; background-position: center; }
+    .card.exp { background-image: url('https://i.imgur.com/mkZEEp2.jpeg'); background-size: cover; background-position: center; }
+    .card.about { 
+      background-image: url('https://i.imgur.com/YG0XCDd.jpeg'); 
+      background-size: cover; 
+      background-position: center; 
+      grid-column: span 2; 
+      min-height: 400px;   
+    }
+
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 1.5rem;
+      color: #aaa;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Elden Hub</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="why.html">Why</a>
+    <a href="if.html">Info</a>
+    <a href="bosses.html">Bosses</a>
+    <a href="exp.html">Experience</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Rise, Tarnished</h2>
+    <p>
+       Discover why it’s one of the most unforgettable open-world RPGs ever created.</p>
+  </section>
+
+  <main>
+    <section class="card why">
+      <h2>Why Play Elden Ring?</h2>
+      <p>Explore why millions of players were drawn to its brutal yet beautiful world.</p>
+      <a href="why.html">Explore</a>
+    </section>
+
+    <section class="card info">
+      <h2>Game Info</h2>
+      <p>Dive into mechanics, classes, and the vast world that defines the Lands Between.</p>
+      <a href="if.html">Read More</a>
+    </section>
+
+    <section class="card bosses">
+      <h2>Bosses</h2>
+      <p>Face epic foes like Margit, Malenia, and Radahn, each with unique challenges.</p>
+      <a href="bosses.html">See Bosses</a>
+    </section>
+
+    <section class="card exp">
+      <h2>Experience</h2>
+      <p>Read personal stories of discovery, defeats, and victories in the journey of a Tarnished.</p>
+      <a href="exp.html">Dive In</a>
+    </section>
+
+    <section class="card about">
+      <h2>About Author</h2>
+      <p>Meet the fan who created this hub, inspired by countless hours in the Lands Between.</p>
+      <a href="about.html">Meet Me</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with passion by a Tarnished fan of Elden Ring.</p>
+  </footer>
+</body>
+</html>

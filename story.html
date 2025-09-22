@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Elden Ring Story</title>
+  <style>
+    body { margin:0; font-family:"Segoe UI",Tahoma,sans-serif; background:#1c1c1c; color:#fff; }
+    header { background:#2a2a2a; color:#f0d88c; text-align:center; padding:20px; }
+    nav { background:#111; display:flex; justify-content:center; gap:40px; padding:15px; }
+    nav a { color:#f0d88c; text-decoration:none; font-weight:bold; }
+    nav a:hover { color:#fff; }
+    .hero { background:url('https://i.imgur.com/KlfAkoh.jpeg') center/cover; padding:100px 20px; text-align:center; position:relative; }
+    .hero::before { content:""; position:absolute; inset:0; background:rgba(0,0,0,0.5); }
+    .hero h2 { position:relative; z-index:1; font-size:3rem; color:#f0d88c; }
+    .timeline { max-width:800px; margin:3rem auto; position:relative; }
+    .event { background:#2a2a2a; padding:1.5rem; border-radius:10px; margin:1.5rem 0; }
+    .event h2 { color:#f0d88c; margin-bottom:.5rem; }
+    footer { background:#111; text-align:center; padding:1.5rem; color:#aaa; margin-top:2rem; }
+  </style>
+</head>
+<body>
+  <header><h1>Elden Hub</h1></header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="why.html">Why</a>
+    <a href="if.html">Info</a>
+    <a href="story.html">Story</a>
+    <a href="bosses.html">Bosses</a>
+    <a href="exp.html">Experience</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <section class="hero"><h2>The Story of the Lands Between</h2></section>
+
+  <div class="timeline">
+    <div class="event">
+      <h2>The Shattering</h2>
+      <p>The Elden Ring was broken, plunging the Lands Between into chaos as demigods fought for fragments of power.</p>
+    </div>
+    <div class="event">
+      <h2>The Tarnished Rise</h2>
+      <p>Exiled warriors, the Tarnished, were called back to restore balance and claim the Elden Ring.</p>
+    </div>
+    <div class="event">
+      <h2>The Journey</h2>
+      <p>From Limgrave’s grassy plains to the crimson rot of Caelid, Tarnished travel across kingdoms filled with danger.</p>
+    </div>
+  </div>
+
+  <footer><p>Made by a Tarnished, for Tarnished. Elden Ring © Bandai Namco.</p></footer>
+</body>
+</html>
